@@ -100,6 +100,8 @@ a:hover { color: var(--accent-dark); }
 .project h3, .project p { margin: 0; }
 .project .tags { align-content: start; align-items: start; }
 .project-links { display: flex; gap: 1rem; font-weight: 600; }
+#projects-content { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 700px) { #projects-content { grid-template-columns: 1fr; } }
 
 /* Skills: one row per group */
 .skills { margin: 0; }

@@ -62,6 +62,13 @@ const CONTENT = {
 
   projects: [
     {
+      name: "Personal Fitness Analysis",
+      summary: "An in-progress study of how my sleep, nutrition, and daily activity relate to changes in my strength and bodyweight, joining wearable, food, and workout logs into one dataset.",
+      tech: ["Python", "pandas", "PostgreSQL", "Tableau"],
+      github: "",
+      writeup: "",
+    },
+    {
       name: "Spotify Streaming Analysis",
       summary: "An end-to-end look at ten years of my own Spotify listening, from raw exports to database to interactive dashboards.",
       tech: ["Python", "pandas", "PostgreSQL", "Power BI"],
