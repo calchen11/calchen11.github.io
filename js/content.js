@@ -63,7 +63,7 @@ const CONTENT = {
   projects: [
     {
       name: "Personal Fitness Analysis",
-      summary: "An in-progress study of how my sleep, nutrition, and daily activity relate to changes in my strength and bodyweight, joining wearable, food, and workout logs into one dataset.",
+      summary: "An in-progress study of how my sleep, nutrition, and daily activity relate to changes in my strength and bodyweight.",
       tech: ["Python", "pandas", "PostgreSQL", "Tableau"],
       github: "",
       writeup: "",
