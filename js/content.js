@@ -26,8 +26,7 @@ const CONTENT = {
     { title: "Programming", items: ["SQL", "Python", "R"] },
     { title: "Visualization & BI", items: ["Excel", "Power BI", "Tableau", "Matplotlib", "Seaborn"] },
     { title: "Other", items: ["Git/GitHub", "ChatGPT", "Claude", "Microsoft Office Suite", "Google Workspace"] },
-    { title: "Soft", items: ["Empathy", "Curiosity + Continuous Learning", "Teamwork/Collaboration", "Communication", "Self-awareness", "Adaptability"] },
-    { title: "Interests", items: ["Weightlifting", "Traveling", "Miami Heat", "Beli", "Reading", "Concerts", "Legos"] },
+    { title: "Interests", items: ["Weightlifting", "Traveling", "Miami Heat", "Beli", "Reading", "Live Music", "Legos"] },
     { title: "Languages", items: ["English (native)", "Taishanese (speaking)"] },
   ],
 
