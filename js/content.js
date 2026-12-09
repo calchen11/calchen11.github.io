@@ -39,10 +39,10 @@ const CONTENT = {
       start: "2025-04",
       end: "2025-08",
       bullets: [
-        "Uncovered product gaps in the market of wireless speakers by assessing themes across Beats and competitor brands",
-        "Executed EDA and sentiment analysis on 4,000+ consumer surveys using Excel, Python (pandas, NumPy), NLP",
+        "Uncovered gaps in the wireless speaker market by comparing themes across Beats and competitor brands",
+        "Conducted EDA and sentiment analysis on 4,000+ consumer surveys using Excel, Python (pandas, NumPy), NLP",
         "Highlighted 6 key product features and 7 purchase drivers, mapping spend across price tiers and buying channels",
-        "Built an interactive dashboard to drive recommendations for a new product launch, presenting to marketing team",
+        "Delivered interactive dashboard that shaped recommendations for a new product launch, presented to marketing",
       ],
     },
     {
@@ -54,7 +54,7 @@ const CONTENT = {
       bullets: [
         "Forecasted NBA player return-to-play timelines by modeling recovery times across 6,500+ historical injury logs",
         "Cleaned injury data and engineered features with pandas and NumPy to prepare data for modeling",
-        "Cut prediction error (MAE) by 8% by benchmarking linear, Random Forest, and Gradient Boosting models",
+        "Cut prediction error (MAE) by 8% by benchmarking and tuning linear and tree-based regression models",
         "Revealed significant injury factors and communicated findings with 10+ Matplotlib and Seaborn visualizations",
       ],
     },
